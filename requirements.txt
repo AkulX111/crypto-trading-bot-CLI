@@ -1,0 +1,11 @@
+# Binance Futures Testnet Trading Bot — Dependencies
+
+# HTTP client for REST API calls
+requests==2.31.0
+
+# Optional: Used indirectly by requests for URL encoding
+urllib3==2.0.7
+
+# Optional: If you prefer python-binance library instead of direct REST
+# Uncomment the line below and remove the requests-based client.py usage
+# python-binance==1.0.19
