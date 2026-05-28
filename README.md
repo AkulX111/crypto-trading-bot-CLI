@@ -32,16 +32,16 @@ trading_bot/
 
 | Feature | Status |
 |---|---|
-| Place MARKET orders (BUY/SELL) | ✅ |
-| Place LIMIT orders (BUY/SELL) | ✅ |
-| Place STOP_MARKET orders (bonus) | ✅ |
-| Input validation with clear error messages | ✅ |
-| Structured file + console logging | ✅ |
-| Binance Testnet only (safe) | ✅ |
-| Symbol existence check on exchange | ✅ |
-| HMAC-SHA256 request signing | ✅ |
-| Network and API error handling | ✅ |
-| Clean CLI with `--help` support | ✅ |
+| Place MARKET orders (BUY/SELL) | Yes |
+| Place LIMIT orders (BUY/SELL) | Yes |
+| Place STOP_MARKET orders (bonus) | Yes |
+| Input validation with clear error messages | Yes |
+| Structured file + console logging | Yes |
+| Binance Testnet only (safe) | Yes |
+| Symbol existence check on exchange | Yes |
+| HMAC-SHA256 request signing | Yes |
+| Network and API error handling | Yes |
+| Clean CLI with `--help` support | Yes |
 
 ---
 
