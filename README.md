@@ -1,10 +1,10 @@
-# 📈 Binance Futures Testnet Trading Bot
+# Binance Futures Testnet Trading Bot
 
 A production-quality Python CLI application to place **MARKET**, **LIMIT**, and **STOP_MARKET** orders on the [Binance Futures Testnet](https://testnet.binancefuture.com). Built for clean code, structured logging, and ease of use.
 
 ---
 
-## 🗂 Project Structure
+## Project Structure
 
 ```
 trading_bot/
@@ -28,7 +28,7 @@ trading_bot/
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Status |
 |---|---|
@@ -45,7 +45,7 @@ trading_bot/
 
 ---
 
-## ⚙️ Setup Instructions
+##  Setup Instructions
 
 ### 1. Prerequisites
 
@@ -86,7 +86,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🔑 Getting Binance Futures Testnet API Keys
+##  Getting Binance Futures Testnet API Keys
 
 1. Go to [https://testnet.binancefuture.com](https://testnet.binancefuture.com)
 2. Click **"Log In with GitHub"** or create a testnet account
@@ -94,11 +94,11 @@ pip install -r requirements.txt
 4. Click **"Generate Key"**
 5. Copy your **API Key** and **Secret Key** — save them somewhere safe
 
-> ⚠️ Testnet keys only work on `testnet.binancefuture.com`. They cannot interact with real Binance accounts or funds.
+> Testnet keys only work on `testnet.binancefuture.com`. They cannot interact with real Binance accounts or funds.
 
 ---
 
-## 🔐 Configuring API Keys
+##  Configuring API Keys
 
 You have two options:
 
@@ -133,11 +133,11 @@ API_KEY = "your_actual_api_key_here"
 API_SECRET = "your_actual_api_secret_here"
 ```
 
-> 💡 Option A (environment variables) is preferred so credentials are never stored in code.
+>  Option A (environment variables) is preferred so credentials are never stored in code.
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 All commands are run from the root `trading_bot/` directory.
 
@@ -179,20 +179,20 @@ python main.py --help
 
 ---
 
-## 📋 CLI Arguments Reference
+##  CLI Arguments Reference
 
 | Argument | Required | Description |
 |---|---|---|
-| `--symbol` | ✅ Yes | Trading pair (e.g., `BTCUSDT`, `ETHUSDT`) |
-| `--side` | ✅ Yes | `BUY` or `SELL` |
-| `--type` | ✅ Yes | `MARKET`, `LIMIT`, or `STOP_MARKET` |
-| `--quantity` | ✅ Yes | Quantity to trade (must be > 0) |
-| `--price` | ⚠️ LIMIT only | Limit price for LIMIT orders |
-| `--stop-price` | ⚠️ STOP_MARKET only | Trigger price for STOP_MARKET orders |
+| `--symbol` |  Yes | Trading pair (e.g., `BTCUSDT`, `ETHUSDT`) |
+| `--side` |  Yes | `BUY` or `SELL` |
+| `--type` |  Yes | `MARKET`, `LIMIT`, or `STOP_MARKET` |
+| `--quantity` |  Yes | Quantity to trade (must be > 0) |
+| `--price` | LIMIT only | Limit price for LIMIT orders |
+| `--stop-price` |  STOP_MARKET only | Trigger price for STOP_MARKET orders |
 
 ---
 
-## 📊 Expected Output
+## Expected Output
 
 ### MARKET Order
 
@@ -218,7 +218,7 @@ python main.py --help
   Avg Price     : 42587.30000
 ============================================================
 
-  ✅  SUCCESS — Order placed successfully.
+    SUCCESS — Order placed successfully.
 ============================================================
 ```
 
@@ -248,19 +248,19 @@ python main.py --help
   Time in Force : GTC
 ============================================================
 
-  ✅  SUCCESS — Order placed successfully.
+  SUCCESS — Order placed successfully.
 ============================================================
 ```
 
 ### Error Example (Missing Price)
 
 ```
-  ⚠️  INPUT ERROR: Price is required for LIMIT orders.
+    INPUT ERROR: Price is required for LIMIT orders.
 ```
 
 ---
 
-## 📝 Logging
+##  Logging
 
 Logs are saved automatically to the `logs/` directory.
 
@@ -281,11 +281,11 @@ YYYY-MM-DD HH:MM:SS | LEVEL    | module | message
 2025-01-15 10:22:02 | INFO     | cli | Order SUCCESS — orderId=3952832154, status=FILLED
 ```
 
-> ✅ API signatures are redacted as `***` in logs for security.
+>  API signatures are redacted as `***` in logs for security.
 
 ---
 
-## 🛡️ Error Handling
+##  Error Handling
 
 The bot handles the following error cases gracefully:
 
@@ -304,7 +304,7 @@ The bot handles the following error cases gracefully:
 
 ---
 
-## 📦 Dependencies
+##  Dependencies
 
 | Package | Purpose |
 |---|---|
@@ -315,7 +315,7 @@ No third-party trading libraries are required. The bot uses the raw Binance REST
 
 ---
 
-## 🔖 Assumptions
+##  Assumptions
 
 1. **Testnet only** — The bot is hardcoded to use `https://testnet.binancefuture.com`. It will not work with live Binance credentials.
 2. **USDT-M Futures** — Only USDT-margined perpetual futures pairs are supported (e.g., `BTCUSDT`, `ETHUSDT`).
@@ -327,7 +327,7 @@ No third-party trading libraries are required. The bot uses the raw Binance REST
 
 ---
 
-## 📁 Sample Log Files
+##  Sample Log Files
 
 | File | Description |
 |---|---|
@@ -336,7 +336,7 @@ No third-party trading libraries are required. The bot uses the raw Binance REST
 
 ---
 
-## 🧑‍💻 Step-by-Step Run Instructions
+##  Step-by-Step Run Instructions
 
 ```bash
 # 1. Navigate to project directory
@@ -369,7 +369,7 @@ cat logs/trading_bot_$(date +%Y-%m-%d).log
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 ```
 main.py
